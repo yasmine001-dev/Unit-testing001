@@ -1,0 +1,23 @@
+{
+  "name": "day2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine",
+    "mocha": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-fetch": "^2.6.12",
+    "request": "^2.88.2"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "jasmine": "^6.1.0",
+    "mocha": "^11.7.5"
+  }
+}
